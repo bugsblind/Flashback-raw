@@ -1,0 +1,16 @@
+{
+  "uuid": "d5312645-4b9d-4319-b2e9-70a89ff79fa1",
+  "name": "Screen",
+  "version_string": "1.21.4",
+  "world_name": "aesthetic.schem",
+  "data_version": 4189,
+  "protocol_version": 769,
+  "total_ticks": 1427,
+  "customNamespacesForRegistries": {},
+  "chunks": {
+    "c0.flashback": {
+      "duration": 1427,
+      "forcePlaySnapshot": false
+    }
+  }
+}
